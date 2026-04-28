@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.log
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+gold_signals.db
+performance_metrics.json
+last_signal_state.json
+last_fundamental_state.json
+telegram_subscribers.json
